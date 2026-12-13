@@ -86,3 +86,9 @@ Each test can be compiled with its required implementation files and executed se
 ## Documentation
 
 See `docs/Time_Space_Complexity.md` for the time and space complexity analysis of the main data structures and operations.
+
+## Project Deliverables
+
+- [Academic project report (PDF)](deliverables/Hospital_Patient_Reception_Project_Report.pdf)
+- [Project presentation (PowerPoint)](deliverables/Hospital_Patient_Reception_Presentation.pptx)
+- [Public repository link](URL.txt)
